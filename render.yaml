@@ -112,7 +112,7 @@ services:
       # other account are rejected, so a valid receipt for money sent elsewhere
       # cannot be claimed. Must match VITE_TELEBIRR_NUMBER in the miniapp.
       - key: VERIFY_TELEBIRR_ACCOUNT
-        value: "0966114511"
+        value: "0912978030"
       # House CBE Birr number and M-Pesa number, same account-binding role as
       # VERIFY_TELEBIRR_ACCOUNT for their methods. Must match VITE_CBEBIRR_NUMBER
       # / VITE_MPESA_NUMBER in the miniapp. Binding is MANDATORY for auto-approval:
